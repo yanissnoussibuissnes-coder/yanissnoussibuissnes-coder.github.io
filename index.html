@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shorts Studio — ScienceEnPixels</title>
+<meta name="description" content="Shorts Studio : outil personnel de création et de publication des Shorts scientifiques de la chaîne ScienceEnPixels.">
+<style>
+  :root { color-scheme: dark; --fond:#0e0f12; --surface:#15171c; --bord:#262a32; --texte:#e8eaef; --texte-2:#a1a8b5; --accent:#4c8dff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.65 "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--fond); color: var(--texte); }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+  .marque { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 18px; }
+  .logo { width: 36px; height: 36px; border-radius: 9px; background: var(--accent); display: grid; place-items: center; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 40px 0 12px; letter-spacing: -.01em; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  p, li { color: var(--texte-2); }
+  a { color: var(--accent); }
+  .carte { background: var(--surface); border: 1px solid var(--bord); border-radius: 12px; padding: 20px 24px; margin-top: 28px; }
+  .lang { color: var(--texte-2); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; margin-top: 48px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--bord); font-size: 14px; color: var(--texte-2); }
+</style>
+</head>
+<body>
+<main>
+  <div class="marque"><span class="logo"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3l8 5-8 5z" fill="#fff"/></svg></span>Shorts Studio</div>
+
+  <h1>L’atelier des Shorts de ScienceEnPixels</h1>
+  <p>Shorts Studio est un <strong>outil personnel</strong> qui fonctionne uniquement sur l’ordinateur de son auteur. Il sert à créer de courtes vidéos de vulgarisation scientifique en pixel art pour la chaîne YouTube <a href="https://www.youtube.com/channel/UCseHSeC-EvkTwij-7jvIpMw">ScienceEnPixels</a>, puis à les publier sur cette même chaîne.</p>
+
+  <div class="carte">
+    <h2 style="margin-top:0">Ce que fait l’outil</h2>
+    <ul>
+      <li>Préparer le script d’un Short, avec ses sources.</li>
+      <li>Générer la narration et l’animation, puis la vidéo finale.</li>
+      <li>Mettre en ligne la vidéo sur la chaîne ScienceEnPixels et la programmer (API YouTube Data).</li>
+      <li>Afficher les statistiques de cette chaîne, uniquement pour son propriétaire (API YouTube Analytics).</li>
+    </ul>
+  </div>
+  <p>L’outil n’est pas proposé au public : il n’a pas d’autres utilisateurs. Détails sur les données : <a href="confidentialite.html">politique de confidentialité</a>.</p>
+
+  <div class="lang" lang="en">English</div>
+  <section lang="en">
+    <h2>The workshop behind ScienceEnPixels Shorts</h2>
+    <p>Shorts Studio is a <strong>private, single-user tool</strong> that runs only on its author’s own computer. It is used to create short pixel-art science videos for the YouTube channel <a href="https://www.youtube.com/channel/UCseHSeC-EvkTwij-7jvIpMw">ScienceEnPixels</a> and to publish them on that same channel, using the YouTube Data API (upload and scheduling) and the YouTube Analytics API (the owner’s own channel statistics). It is not offered to the public and has no other users. See the <a href="confidentialite.html#en">privacy policy</a>.</p>
+  </section>
+
+  <footer>Shorts Studio · ScienceEnPixels · <a href="confidentialite.html">Confidentialité / Privacy</a></footer>
+</main>
+</body>
+</html>
