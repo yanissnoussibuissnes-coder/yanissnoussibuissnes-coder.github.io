@@ -18,6 +18,8 @@
   a { color: var(--accent); }
   .carte { background: var(--surface); border: 1px solid var(--bord); border-radius: 12px; padding: 20px 24px; margin-top: 28px; }
   .lang { color: var(--texte-2); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; margin-top: 48px; }
+  .yt { display:flex; gap:14px; align-items:flex-start; }
+  .yt svg { flex:none; margin-top:3px; }
   footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--bord); font-size: 14px; color: var(--texte-2); }
 </style>
 </head>
@@ -37,15 +39,18 @@
       <li>Afficher les statistiques de cette chaîne, uniquement pour son propriétaire (API YouTube Analytics).</li>
     </ul>
   </div>
-  <p>L’outil n’est pas proposé au public : il n’a pas d’autres utilisateurs. Détails sur les données : <a href="confidentialite.html">politique de confidentialité</a>.</p>
+  <p>L’outil n’est pas proposé au public : il n’a pas d’autres utilisateurs.</p>
+  <div class="carte yt"><svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#ff0000"/><path d="M11 5.5l7.5 4.5-7.5 4.5z" fill="#fff"/></svg>
+    <div><strong>Utilise les services d’API YouTube</strong> (YouTube API Services). En utilisant Shorts Studio, vous acceptez les <a href="https://www.youtube.com/t/terms">Conditions d’utilisation de YouTube</a>.<br>
+    <a href="confidentialite.html">Politique de confidentialité</a> · <a href="conditions.html">Conditions d’utilisation</a> · <a href="https://policies.google.com/privacy">Règles de confidentialité de Google</a></div></div>
 
   <div class="lang" lang="en">English</div>
   <section lang="en">
     <h2>The workshop behind ScienceEnPixels Shorts</h2>
-    <p>Shorts Studio is a <strong>private, single-user tool</strong> that runs only on its author’s own computer. It is used to create short pixel-art science videos for the YouTube channel <a href="https://www.youtube.com/channel/UCseHSeC-EvkTwij-7jvIpMw">ScienceEnPixels</a> and to publish them on that same channel, using the YouTube Data API (upload and scheduling) and the YouTube Analytics API (the owner’s own channel statistics). It is not offered to the public and has no other users. See the <a href="confidentialite.html#en">privacy policy</a>.</p>
+    <p>Shorts Studio is a <strong>private, single-user tool</strong> that runs only on its author’s own computer. It is used to create short pixel-art science videos for the YouTube channel <a href="https://www.youtube.com/channel/UCseHSeC-EvkTwij-7jvIpMw">ScienceEnPixels</a> and to publish them on that same channel, using the YouTube Data API (upload and scheduling) and the YouTube Analytics API (the owner’s own channel statistics). It is not offered to the public and has no other users. By using Shorts Studio you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See the <a href="confidentialite.html#en">privacy policy</a>, the <a href="conditions.html#en">terms of service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   </section>
 
-  <footer>Shorts Studio · ScienceEnPixels · <a href="confidentialite.html">Confidentialité / Privacy</a></footer>
+  <footer>Shorts Studio · ScienceEnPixels · <a href="confidentialite.html">Confidentialité / Privacy</a> · <a href="conditions.html">Conditions / Terms</a> · Uses YouTube API Services</footer>
 </main>
 </body>
 </html>
